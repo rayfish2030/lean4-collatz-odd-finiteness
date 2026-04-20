@@ -1,0 +1,16 @@
+/.lake/
+/lake-packages/
+/build/
+lake-manifest.json
+*.olean
+*.ilean
+*.trace
+*.hash
+*.c
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+.DS_Store
+Thumbs.db
